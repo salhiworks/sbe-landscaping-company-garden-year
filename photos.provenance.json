@@ -1,0 +1,514 @@
+{
+  "about": "Provenance of every bundled photograph of landscaping-company-garden-year: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/landscaping-company-garden-year/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-26",
+  "originals": [
+    {
+      "master": "pexels-7174109.jpg",
+      "source": "pexels",
+      "pexelsId": 7174109,
+      "page": "https://www.pexels.com/photo/cottage-exterior-near-plants-and-pathways-in-yard-7174109/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7174109/pexels-photo-7174109.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 6748,
+      "height": 4610,
+      "sha256": "d995b4a3b0bb4c3c185f30dc98fa7fbb0a21459d2b258b64c5fffbef7dc0cfd9",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero-wide",
+          "crop": {
+            "left": 964,
+            "top": 2200,
+            "width": 4820,
+            "height": 2410
+          },
+          "retouch": [],
+          "alt": "Low clipped hedges, lawn panels and a pale stone path lead to beds of red and pink roses and a flight of stone steps."
+        },
+        {
+          "id": "hero-tall",
+          "crop": {
+            "left": 2112,
+            "top": 2300,
+            "width": 1848,
+            "height": 2310
+          },
+          "retouch": [],
+          "alt": "Low clipped hedges, lawn panels and a pale stone path lead to beds of red and pink roses and a flight of stone steps."
+        },
+        {
+          "id": "parterre",
+          "crop": null,
+          "retouch": [],
+          "alt": "A formal garden of low clipped hedges, lawn panels and pale stone paths leading to rose beds and the steps of a red-brick house."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7174105.jpg",
+      "source": "pexels",
+      "pexelsId": 7174105,
+      "page": "https://www.pexels.com/photo/cottage-exterior-near-garden-with-plants-and-pathways-7174105/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7174105/pexels-photo-7174105.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7342,
+      "height": 4900,
+      "sha256": "521b6338dfbd8523a17722d3ef376b34f3e8f0cc3271a566ba83930f77edb6d0",
+      "generated": false,
+      "uses": [
+        {
+          "id": "parterre-path",
+          "crop": {
+            "left": 1300,
+            "top": 0,
+            "width": 6042,
+            "height": 4900
+          },
+          "retouch": [],
+          "alt": "A curving flagstone path winds between white roses, clipped shrubs and a lawn towards a stone birdbath and a brick house among pines."
+        },
+        {
+          "id": "svc-design",
+          "crop": {
+            "left": 1300,
+            "top": 0,
+            "width": 3920,
+            "height": 4900
+          },
+          "retouch": [],
+          "alt": "A curving flagstone path winds between white roses and clipped shrubs towards a stone birdbath on a lawn."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7174102.jpg",
+      "source": "pexels",
+      "pexelsId": 7174102,
+      "page": "https://www.pexels.com/photo/gazebo-near-pond-and-plants-with-flowers-7174102/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7174102/pexels-photo-7174102.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 6046,
+      "height": 4035,
+      "sha256": "42626bc196ec6f4e1dc46ad8cb76d4ed9a125511af7229578e716b4376229ce8",
+      "generated": false,
+      "uses": [
+        {
+          "id": "parterre-pond",
+          "crop": null,
+          "retouch": [],
+          "alt": "A carved timber pavilion stands over a lily pond edged with boulders, red-leaved shrubs and grasses, under tall pines."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7587879.jpg",
+      "source": "pexels",
+      "pexelsId": 7587879,
+      "page": "https://www.pexels.com/photo/terrace-in-house-7587879/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7587879/pexels-photo-7587879.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 6471,
+      "height": 4319,
+      "sha256": "1d2bacac5a2bce6e152a7786eea5e2edb8c1959c6d17d7a25639a79bbb1c53dd",
+      "generated": false,
+      "uses": [
+        {
+          "id": "pergola-deck",
+          "crop": null,
+          "retouch": [],
+          "alt": "A timber deck with a dining table under a dark steel pergola beside a charcoal-rendered single-storey house, with lawn and birch trees."
+        },
+        {
+          "id": "svc-living",
+          "crop": {
+            "left": 2700,
+            "top": 0,
+            "width": 3455,
+            "height": 4319
+          },
+          "retouch": [],
+          "alt": "A timber deck with a dining table under a dark steel pergola."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7587880.jpg",
+      "source": "pexels",
+      "pexelsId": 7587880,
+      "page": "https://www.pexels.com/photo/modern-house-exterior-7587880/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7587880/pexels-photo-7587880.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "42c4ebe4d086ad84c913530c5d620d3a2a447e07d4ac301d1ab699be99af89a4",
+      "generated": false,
+      "uses": [
+        {
+          "id": "pergola-lawn",
+          "crop": null,
+          "retouch": [],
+          "alt": "A striped lawn runs beside a tall conifer hedge and a pale stone path towards the pergola deck of a charcoal-rendered house."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7061672.jpg",
+      "source": "pexels",
+      "pexelsId": 7061672,
+      "page": "https://www.pexels.com/photo/backyard-of-modern-cottage-with-terrace-7061672/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7061672/pexels-photo-7061672.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "78886b289e58d6ecaea9d79dd41c4eeb83c0565cf685aafd8312cb0214263e94",
+      "generated": false,
+      "uses": [
+        {
+          "id": "terrace-autumn",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 3740,
+              "top": 1900,
+              "width": 420,
+              "height": 520,
+              "blur": 40,
+              "why": "a framed painting on the terrace wall (an artwork)"
+            }
+          ],
+          "alt": "A brick-paved path leads past clipped conifers and an autumn border of sedum to a covered terrace, with a red maple in leaf."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7061662.jpg",
+      "source": "pexels",
+      "pexelsId": 7061662,
+      "page": "https://www.pexels.com/photo/big-suburb-house-with-terrace-and-backyard-7061662/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7061662/pexels-photo-7061662.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "15931c40e43f2a439ce9e429b80c6acf0ced16f246d920859fa0cd7f582a9c4a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "terrace-lawn",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 4440,
+              "top": 2020,
+              "width": 640,
+              "height": 470,
+              "blur": 40,
+              "why": "a framed painting on the terrace wall (an artwork)"
+            }
+          ],
+          "alt": "A wide lawn in front of a timber-framed house with an open covered terrace, a planted bed and trees turning red and gold."
+        }
+      ]
+    },
+    {
+      "master": "pexels-570041.jpg",
+      "source": "pexels",
+      "pexelsId": 570041,
+      "page": "https://www.pexels.com/photo/landscape-photography-of-flower-garden-570041/",
+      "photographer": "Mina-Marie Michell",
+      "photographerProfile": "https://www.pexels.com/@mina-marie-michell-161605/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/570041/pexels-photo-570041.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 4288,
+      "height": 2840,
+      "sha256": "fc8f1b67aebd8e2fe0dde3fe35a2106e072c375b6a5b511ec50c964be5119021",
+      "generated": false,
+      "uses": [
+        {
+          "id": "meadow",
+          "crop": null,
+          "retouch": [],
+          "alt": "A wildflower meadow of poppies, cornflowers and daisies in front of a lawn and mature trees."
+        },
+        {
+          "id": "svc-lawns",
+          "crop": {
+            "left": 1008,
+            "top": 0,
+            "width": 2272,
+            "height": 2840
+          },
+          "retouch": [],
+          "alt": "A wildflower meadow of poppies, cornflowers and daisies."
+        }
+      ]
+    },
+    {
+      "master": "pexels-18021386.jpg",
+      "source": "pexels",
+      "pexelsId": 18021386,
+      "page": "https://www.pexels.com/photo/photo-of-steps-in-a-park-and-high-grass-18021386/",
+      "photographer": "Alessandra Gavilano",
+      "photographerProfile": "https://www.pexels.com/@alessandra-gavilano-695511310/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/18021386/pexels-photo-18021386.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 3456,
+      "height": 5184,
+      "sha256": "575f45916856a83ee8b6e555513d13c8658b77c1967131308f5650fc6267fd9e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "steps",
+          "crop": {
+            "left": 0,
+            "top": 1440,
+            "width": 3456,
+            "height": 2304
+          },
+          "retouch": [],
+          "alt": "Worn stone steps climb between long grasses and shrubs in summer light."
+        },
+        {
+          "id": "svc-hard",
+          "crop": {
+            "left": 0,
+            "top": 500,
+            "width": 3456,
+            "height": 4320
+          },
+          "retouch": [],
+          "alt": "Worn stone steps climb between long grasses and shrubs."
+        }
+      ]
+    },
+    {
+      "master": "pexels-27176769.jpg",
+      "source": "pexels",
+      "pexelsId": 27176769,
+      "page": "https://www.pexels.com/photo/hands-of-a-woman-planting-in-a-garden-27176769/",
+      "photographer": "Helena Lopes",
+      "photographerProfile": "https://www.pexels.com/@helenalopes/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/27176769/pexels-photo-27176769.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "c20374f8793661fb7de6cb11674ed7fbf55fc92601c974bdd4887beb34f0247e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-planting",
+          "crop": {
+            "left": 2400,
+            "top": 0,
+            "width": 2918,
+            "height": 3648
+          },
+          "retouch": [],
+          "alt": "Gloved hands set seedlings into dark, freshly dug soil beside a hand trowel."
+        }
+      ]
+    },
+    {
+      "master": "pexels-12142540.jpg",
+      "source": "pexels",
+      "pexelsId": 12142540,
+      "page": "https://www.pexels.com/photo/a-person-using-pruning-shears-12142540/",
+      "photographer": "Tamara Elnova",
+      "photographerProfile": "https://www.pexels.com/@tamara-elnova-218645958/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/12142540/pexels-photo-12142540.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 4857,
+      "height": 3199,
+      "sha256": "93b3d28087ebdd8dd73e55b1680681aba812fd8cbcc6b72d17b2f4bb4e478612",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-care",
+          "crop": {
+            "left": 1150,
+            "top": 0,
+            "width": 2559,
+            "height": 3199
+          },
+          "retouch": [],
+          "alt": "Hands trim the green shoots of a shrub with pruning shears."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5027619.jpg",
+      "source": "pexels",
+      "pexelsId": 5027619,
+      "page": "https://www.pexels.com/photo/close-up-shot-of-a-person-using-shears-to-trim-leaves-5027619/",
+      "photographer": "Anna Shvets",
+      "photographerProfile": "https://www.pexels.com/@shvetsa/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5027619/pexels-photo-5027619.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 6082,
+      "height": 4055,
+      "sha256": "eb60d32dd355a171cb74704f08d1a8bc3e5b82e7e5daf8153babde305d17c47e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "about",
+          "crop": {
+            "left": 553,
+            "top": 760,
+            "width": 2636,
+            "height": 3295
+          },
+          "retouch": [],
+          "alt": "Long-handled shears with orange grips cut the slender shoots of a willow hedge."
+        }
+      ]
+    },
+    {
+      "master": "pexels-14349832.jpg",
+      "source": "pexels",
+      "pexelsId": 14349832,
+      "page": "https://www.pexels.com/photo/close-up-photograph-of-frosty-leaves-14349832/",
+      "photographer": "Eugene Golovesov",
+      "photographerProfile": "https://www.pexels.com/@eugene-golovesov-1810803/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/14349832/pexels-photo-14349832.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 3024,
+      "height": 4032,
+      "sha256": "3149c710663a5f24846aab8e586552660e58ba8576d219de3729792353fce128",
+      "generated": false,
+      "uses": [
+        {
+          "id": "season-winter",
+          "crop": {
+            "left": 0,
+            "top": 126,
+            "width": 3024,
+            "height": 3780
+          },
+          "retouch": [],
+          "alt": "Dark green leaves edged with white frost."
+        }
+      ]
+    },
+    {
+      "master": "pexels-20395398.jpg",
+      "source": "pexels",
+      "pexelsId": 20395398,
+      "page": "https://www.pexels.com/photo/close-up-of-apple-blossom-branch-20395398/",
+      "photographer": "Lara",
+      "photographerProfile": "https://www.pexels.com/@larissafarber/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/20395398/pexels-photo-20395398.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 6016,
+      "height": 4016,
+      "sha256": "86acb8e3aab0937f7d0a6e2cdc4c4d01dc0ebd79f2361cbe5e859df2f470b6c3",
+      "generated": false,
+      "uses": [
+        {
+          "id": "season-spring",
+          "crop": {
+            "left": 2200,
+            "top": 0,
+            "width": 3213,
+            "height": 4016
+          },
+          "retouch": [],
+          "alt": "White apple blossom on a bare branch."
+        }
+      ]
+    },
+    {
+      "master": "pexels-18671993.jpg",
+      "source": "pexels",
+      "pexelsId": 18671993,
+      "page": "https://www.pexels.com/photo/green-deep-tall-grasses-18671993/",
+      "photographer": "ZhiCheng Zhang",
+      "photographerProfile": "https://www.pexels.com/@zhicheng-zhang-312594413/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/18671993/pexels-photo-18671993.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7952,
+      "height": 4473,
+      "sha256": "b4ed7ba06e7ececf22147fff4fb5fabb8207940e86768aa6252789216b58633c",
+      "generated": false,
+      "uses": [
+        {
+          "id": "season-summer",
+          "crop": {
+            "left": 2187,
+            "top": 0,
+            "width": 3578,
+            "height": 4473
+          },
+          "retouch": [],
+          "alt": "Long green grass moving in the wind."
+        },
+        {
+          "id": "areas-band",
+          "crop": {
+            "left": 0,
+            "top": 600,
+            "width": 7952,
+            "height": 3000
+          },
+          "retouch": [],
+          "alt": "Long green grass moving in the wind, seen close up."
+        }
+      ]
+    },
+    {
+      "master": "pexels-31355850.jpg",
+      "source": "pexels",
+      "pexelsId": 31355850,
+      "page": "https://www.pexels.com/photo/vibrant-autumn-leaves-on-japanese-maple-tree-31355850/",
+      "photographer": "Alan Wang",
+      "photographerProfile": "https://www.pexels.com/@alankrantas/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/31355850/pexels-photo-31355850.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 2794,
+      "height": 4394,
+      "sha256": "8f2c03fef3582d14ca3a12a36f254a1a845e8739e62f4d0d10073e54c877c95c",
+      "generated": false,
+      "uses": [
+        {
+          "id": "season-autumn",
+          "crop": {
+            "left": 0,
+            "top": 450,
+            "width": 2794,
+            "height": 3492
+          },
+          "retouch": [],
+          "alt": "Red and orange maple leaves on thin branches."
+        }
+      ]
+    }
+  ]
+}

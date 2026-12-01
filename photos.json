@@ -1,0 +1,592 @@
+{
+  "about": "The bundled photographs of this starter: real stock photographs from Pexels, under the Pexels licence (not MIT) — see PHOTOS.md. `master` names the original file, kept outside the repository (the collection's git-ignored masters/ folder); `crop` and `retouch` are in the original's pixels. scripts/process-photos.mjs turns each into public/photos/<id>-<width>.avif|webp (AVIF, and WebP as the fallback, at the widths the layouts ask for; `avifQuality`/`webpQuality` per use, `qualityByWidth` for a width only high-density screens load) and src/site/photos.generated.ts. Retouching is non-generative only: a light blur over a small mark (here: two framed paintings on a terrace wall).",
+  "photos": [
+    {
+      "id": "hero-wide",
+      "master": "pexels-7174109.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7174109,
+        "page": "https://www.pexels.com/photo/cottage-exterior-near-plants-and-pathways-in-yard-7174109/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 964,
+        "top": 2200,
+        "width": 4820,
+        "height": 2410
+      },
+      "widths": [
+        800,
+        1440,
+        1920
+      ],
+      "alt": "Low clipped hedges, lawn panels and a pale stone path lead to beds of red and pink roses and a flight of stone steps.",
+      "avifQuality": 46,
+      "webpQuality": 56,
+      "qualityByWidth": {
+        "1920": {
+          "avif": 38,
+          "webp": 48
+        }
+      }
+    },
+    {
+      "id": "hero-tall",
+      "master": "pexels-7174109.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7174109,
+        "page": "https://www.pexels.com/photo/cottage-exterior-near-plants-and-pathways-in-yard-7174109/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 2112,
+        "top": 2300,
+        "width": 1848,
+        "height": 2310
+      },
+      "widths": [
+        480,
+        736
+      ],
+      "alt": "Low clipped hedges, lawn panels and a pale stone path lead to beds of red and pink roses and a flight of stone steps.",
+      "avifQuality": 43,
+      "webpQuality": 54
+    },
+    {
+      "id": "parterre",
+      "master": "pexels-7174109.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7174109,
+        "page": "https://www.pexels.com/photo/cottage-exterior-near-plants-and-pathways-in-yard-7174109/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        800,
+        1280
+      ],
+      "alt": "A formal garden of low clipped hedges, lawn panels and pale stone paths leading to rose beds and the steps of a red-brick house.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "parterre-path",
+      "master": "pexels-7174105.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7174105,
+        "page": "https://www.pexels.com/photo/cottage-exterior-near-garden-with-plants-and-pathways-7174105/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 1300,
+        "top": 0,
+        "width": 6042,
+        "height": 4900
+      },
+      "widths": [
+        720,
+        1000
+      ],
+      "alt": "A curving flagstone path winds between white roses, clipped shrubs and a lawn towards a stone birdbath and a brick house among pines.",
+      "avifQuality": 42,
+      "webpQuality": 45,
+      "qualityByWidth": {
+        "1000": {
+          "avif": 38,
+          "webp": 42
+        }
+      }
+    },
+    {
+      "id": "parterre-pond",
+      "master": "pexels-7174102.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7174102,
+        "page": "https://www.pexels.com/photo/gazebo-near-pond-and-plants-with-flowers-7174102/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        720,
+        1000
+      ],
+      "alt": "A carved timber pavilion stands over a lily pond edged with boulders, red-leaved shrubs and grasses, under tall pines.",
+      "avifQuality": 42,
+      "webpQuality": 45,
+      "qualityByWidth": {
+        "1000": {
+          "avif": 38,
+          "webp": 42
+        }
+      }
+    },
+    {
+      "id": "pergola-deck",
+      "master": "pexels-7587879.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7587879,
+        "page": "https://www.pexels.com/photo/terrace-in-house-7587879/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        800,
+        1120
+      ],
+      "alt": "A timber deck with a dining table under a dark steel pergola beside a charcoal-rendered single-storey house, with lawn and birch trees.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "pergola-lawn",
+      "master": "pexels-7587880.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7587880,
+        "page": "https://www.pexels.com/photo/modern-house-exterior-7587880/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        800,
+        1280
+      ],
+      "alt": "A striped lawn runs beside a tall conifer hedge and a pale stone path towards the pergola deck of a charcoal-rendered house.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "terrace-autumn",
+      "master": "pexels-7061672.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7061672,
+        "page": "https://www.pexels.com/photo/backyard-of-modern-cottage-with-terrace-7061672/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "retouch": [
+        {
+          "left": 3740,
+          "top": 1900,
+          "width": 420,
+          "height": 520,
+          "blur": 40,
+          "why": "a framed painting on the terrace wall (an artwork)"
+        }
+      ],
+      "widths": [
+        800,
+        1120
+      ],
+      "alt": "A brick-paved path leads past clipped conifers and an autumn border of sedum to a covered terrace, with a red maple in leaf.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "terrace-lawn",
+      "master": "pexels-7061662.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7061662,
+        "page": "https://www.pexels.com/photo/big-suburb-house-with-terrace-and-backyard-7061662/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "retouch": [
+        {
+          "left": 4440,
+          "top": 2020,
+          "width": 640,
+          "height": 470,
+          "blur": 40,
+          "why": "a framed painting on the terrace wall (an artwork)"
+        }
+      ],
+      "widths": [
+        800,
+        1280
+      ],
+      "alt": "A wide lawn in front of a timber-framed house with an open covered terrace, a planted bed and trees turning red and gold.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "meadow",
+      "master": "pexels-570041.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 570041,
+        "page": "https://www.pexels.com/photo/landscape-photography-of-flower-garden-570041/",
+        "photographer": "Mina-Marie Michell",
+        "profile": "https://www.pexels.com/@mina-marie-michell-161605/"
+      },
+      "widths": [
+        800,
+        1280
+      ],
+      "alt": "A wildflower meadow of poppies, cornflowers and daisies in front of a lawn and mature trees.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "steps",
+      "master": "pexels-18021386.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 18021386,
+        "page": "https://www.pexels.com/photo/photo-of-steps-in-a-park-and-high-grass-18021386/",
+        "photographer": "Alessandra Gavilano",
+        "profile": "https://www.pexels.com/@alessandra-gavilano-695511310/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 1440,
+        "width": 3456,
+        "height": 2304
+      },
+      "widths": [
+        800,
+        1120
+      ],
+      "alt": "Worn stone steps climb between long grasses and shrubs in summer light.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "svc-design",
+      "master": "pexels-7174105.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7174105,
+        "page": "https://www.pexels.com/photo/cottage-exterior-near-garden-with-plants-and-pathways-7174105/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 1300,
+        "top": 0,
+        "width": 3920,
+        "height": 4900
+      },
+      "widths": [
+        240,
+        480,
+        720
+      ],
+      "alt": "A curving flagstone path winds between white roses and clipped shrubs towards a stone birdbath on a lawn.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "svc-hard",
+      "master": "pexels-18021386.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 18021386,
+        "page": "https://www.pexels.com/photo/photo-of-steps-in-a-park-and-high-grass-18021386/",
+        "photographer": "Alessandra Gavilano",
+        "profile": "https://www.pexels.com/@alessandra-gavilano-695511310/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 500,
+        "width": 3456,
+        "height": 4320
+      },
+      "widths": [
+        240,
+        480,
+        720
+      ],
+      "alt": "Worn stone steps climb between long grasses and shrubs.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "svc-planting",
+      "master": "pexels-27176769.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 27176769,
+        "page": "https://www.pexels.com/photo/hands-of-a-woman-planting-in-a-garden-27176769/",
+        "photographer": "Helena Lopes",
+        "profile": "https://www.pexels.com/@helenalopes/"
+      },
+      "crop": {
+        "left": 2400,
+        "top": 0,
+        "width": 2918,
+        "height": 3648
+      },
+      "widths": [
+        240,
+        480,
+        720
+      ],
+      "alt": "Gloved hands set seedlings into dark, freshly dug soil beside a hand trowel.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "svc-lawns",
+      "master": "pexels-570041.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 570041,
+        "page": "https://www.pexels.com/photo/landscape-photography-of-flower-garden-570041/",
+        "photographer": "Mina-Marie Michell",
+        "profile": "https://www.pexels.com/@mina-marie-michell-161605/"
+      },
+      "crop": {
+        "left": 1008,
+        "top": 0,
+        "width": 2272,
+        "height": 2840
+      },
+      "widths": [
+        240,
+        480,
+        720
+      ],
+      "alt": "A wildflower meadow of poppies, cornflowers and daisies.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "svc-living",
+      "master": "pexels-7587879.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7587879,
+        "page": "https://www.pexels.com/photo/terrace-in-house-7587879/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 2700,
+        "top": 0,
+        "width": 3455,
+        "height": 4319
+      },
+      "widths": [
+        240,
+        480,
+        720
+      ],
+      "alt": "A timber deck with a dining table under a dark steel pergola.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "svc-care",
+      "master": "pexels-12142540.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 12142540,
+        "page": "https://www.pexels.com/photo/a-person-using-pruning-shears-12142540/",
+        "photographer": "Tamara Elnova",
+        "profile": "https://www.pexels.com/@tamara-elnova-218645958/"
+      },
+      "crop": {
+        "left": 1150,
+        "top": 0,
+        "width": 2559,
+        "height": 3199
+      },
+      "widths": [
+        240,
+        480,
+        720
+      ],
+      "alt": "Hands trim the green shoots of a shrub with pruning shears.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    },
+    {
+      "id": "about",
+      "master": "pexels-5027619.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5027619,
+        "page": "https://www.pexels.com/photo/close-up-shot-of-a-person-using-shears-to-trim-leaves-5027619/",
+        "photographer": "Anna Shvets",
+        "profile": "https://www.pexels.com/@shvetsa/"
+      },
+      "crop": {
+        "left": 553,
+        "top": 760,
+        "width": 2636,
+        "height": 3295
+      },
+      "widths": [
+        400,
+        560,
+        760,
+        1040
+      ],
+      "alt": "Long-handled shears with orange grips cut the slender shoots of a willow hedge.",
+      "avifQuality": 42,
+      "webpQuality": 45,
+      "qualityByWidth": {
+        "1040": {
+          "avif": 36,
+          "webp": 42
+        }
+      }
+    },
+    {
+      "id": "season-winter",
+      "master": "pexels-14349832.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 14349832,
+        "page": "https://www.pexels.com/photo/close-up-photograph-of-frosty-leaves-14349832/",
+        "photographer": "Eugene Golovesov",
+        "profile": "https://www.pexels.com/@eugene-golovesov-1810803/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 126,
+        "width": 3024,
+        "height": 3780
+      },
+      "widths": [
+        360,
+        640
+      ],
+      "alt": "Dark green leaves edged with white frost.",
+      "avifQuality": 40,
+      "webpQuality": 45,
+      "qualityByWidth": {
+        "640": {
+          "avif": 36,
+          "webp": 42
+        }
+      }
+    },
+    {
+      "id": "season-spring",
+      "master": "pexels-20395398.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 20395398,
+        "page": "https://www.pexels.com/photo/close-up-of-apple-blossom-branch-20395398/",
+        "photographer": "Lara",
+        "profile": "https://www.pexels.com/@larissafarber/"
+      },
+      "crop": {
+        "left": 2200,
+        "top": 0,
+        "width": 3213,
+        "height": 4016
+      },
+      "widths": [
+        360,
+        640
+      ],
+      "alt": "White apple blossom on a bare branch.",
+      "avifQuality": 40,
+      "webpQuality": 45,
+      "qualityByWidth": {
+        "640": {
+          "avif": 36,
+          "webp": 42
+        }
+      }
+    },
+    {
+      "id": "season-summer",
+      "master": "pexels-18671993.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 18671993,
+        "page": "https://www.pexels.com/photo/green-deep-tall-grasses-18671993/",
+        "photographer": "ZhiCheng Zhang",
+        "profile": "https://www.pexels.com/@zhicheng-zhang-312594413/"
+      },
+      "crop": {
+        "left": 2187,
+        "top": 0,
+        "width": 3578,
+        "height": 4473
+      },
+      "widths": [
+        360,
+        640
+      ],
+      "alt": "Long green grass moving in the wind.",
+      "avifQuality": 40,
+      "webpQuality": 45,
+      "qualityByWidth": {
+        "640": {
+          "avif": 36,
+          "webp": 42
+        }
+      }
+    },
+    {
+      "id": "season-autumn",
+      "master": "pexels-31355850.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 31355850,
+        "page": "https://www.pexels.com/photo/vibrant-autumn-leaves-on-japanese-maple-tree-31355850/",
+        "photographer": "Alan Wang",
+        "profile": "https://www.pexels.com/@alankrantas/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 450,
+        "width": 2794,
+        "height": 3492
+      },
+      "widths": [
+        360,
+        640
+      ],
+      "alt": "Red and orange maple leaves on thin branches.",
+      "avifQuality": 40,
+      "webpQuality": 45,
+      "qualityByWidth": {
+        "640": {
+          "avif": 36,
+          "webp": 42
+        }
+      }
+    },
+    {
+      "id": "areas-band",
+      "master": "pexels-18671993.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 18671993,
+        "page": "https://www.pexels.com/photo/green-deep-tall-grasses-18671993/",
+        "photographer": "ZhiCheng Zhang",
+        "profile": "https://www.pexels.com/@zhicheng-zhang-312594413/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 600,
+        "width": 7952,
+        "height": 3000
+      },
+      "widths": [
+        800,
+        1120
+      ],
+      "alt": "Long green grass moving in the wind, seen close up.",
+      "avifQuality": 40,
+      "webpQuality": 45
+    }
+  ]
+}
