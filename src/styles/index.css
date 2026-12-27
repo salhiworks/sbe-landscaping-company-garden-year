@@ -594,7 +594,11 @@ html:not(.js) .js-only {
   display: none;
 }
 
+/* Close stays at the top of the open menu, above the first row, however tall the header is. */
 .menu[open] > summary {
+  position: fixed;
+  top: 1rem;
+  right: var(--gutter);
   background: var(--night-2);
   border-color: var(--line-night);
   color: var(--on-night);
@@ -3123,4 +3127,35 @@ textarea.input {
 /* A section straight after a page head needs no second gap. */
 .page-head + .section {
   padding-top: clamp(1rem, 3vw, 2rem);
+}
+
+/* A long business name wraps between its words on phones, and the buttons keep their place. A name that fits on one line looks the same as before. */
+@media (max-width: 63.99em) {
+  .masthead .brand {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .masthead .wordmark,
+  .masthead .wordmark-name {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .masthead .nav-narrow {
+    flex: none;
+  }
+}
+
+.wordmark--footer {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* One very long word: a little smaller, so it stays in one piece. */
+@media (min-width: 64em) {
+  .wordmark--footer.long-word {
+    font-size: 2.3rem;
+  }
 }

@@ -46,7 +46,7 @@ export function HomePage() {
         <section className="section" aria-labelledby="work-title">
           <div className="section-head section-head--split">
             <div>
-              <p className="eyebrow">Demonstration gardens</p>
+              <p className="eyebrow">{data.mode !== 'live' ? 'Demonstration gardens' : 'Gardens'}</p>
               <h2 id="work-title" className="section-title">
                 {text(v, 'home.workTitle') || 'Gardens'}
               </h2>
@@ -200,7 +200,7 @@ export function ServicePage({ slug }: { slug: string }) {
       {related.length ? (
         <section className="section" aria-labelledby="related-title">
           <div className="section-head">
-            <p className="eyebrow">Demonstration gardens</p>
+            <p className="eyebrow">{data.mode !== 'live' ? 'Demonstration gardens' : 'Gardens'}</p>
             <h2 id="related-title" className="section-title">
               {service.name} in a garden
             </h2>

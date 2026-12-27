@@ -10,7 +10,7 @@ export const telHref = (phone: string) => `tel:${phone.replace(/[^+\d]/g, '')}`;
 export function Wordmark({ name, className = 'wordmark' }: { name: string; className?: string }) {
   const parts = name.split(/(\s&\s|\sand\s)/);
   return (
-    <span className={className}>
+    <span className={`${className}${/\S{13,}/.test(name) ? ' long-word' : ''}`}>
       {parts.map((p, i) => (/^\s(&|and)\s$/.test(p) ? <em key={i}>{p}</em> : <span key={i}>{p}</span>))}
     </span>
   );
